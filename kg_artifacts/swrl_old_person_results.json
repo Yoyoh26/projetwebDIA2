@@ -1,0 +1,17 @@
+{
+  "rule": "Person(?p), age(?p, ?a), greaterThan(?a, 60) -> OldPerson(?p)",
+  "reasoner_used": "Pellet",
+  "count": 2,
+  "results": [
+    {
+      "individual": "Marie",
+      "age": 69,
+      "inferred_class": "OldPerson"
+    },
+    {
+      "individual": "Peter",
+      "age": 70,
+      "inferred_class": "OldPerson"
+    }
+  ]
+}

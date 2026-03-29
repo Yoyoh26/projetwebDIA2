@@ -1,0 +1,10 @@
+{
+  "dataset": "full",
+  "triples": 81475,
+  "train_triples": 65180,
+  "valid_triples": 8147,
+  "test_triples": 8148,
+  "entities": 32372,
+  "relations": 27,
+  "entities_only_outside_train": 0
+}

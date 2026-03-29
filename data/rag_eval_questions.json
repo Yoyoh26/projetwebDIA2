@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Which genres are the most frequent among films in the graph?",
+    "expected_answer": "The most frequent genres associated with films in the graph, ideally with their counts."
+  },
+  {
+    "question": "Which countries appear most often as country of origin for films?",
+    "expected_answer": "The most frequent countries of origin for films, ideally with their counts."
+  },
+  {
+    "question": "Which original languages are associated with films in the graph?",
+    "expected_answer": "The original languages linked to films in the graph."
+  },
+  {
+    "question": "Which actors appear in more than four films in the graph? Return the actor and the number of films.",
+    "expected_answer": "Actors who appear in more than four films, together with the number of films they appear in."
+  },
+  {
+    "question": "Show films with their production companies.",
+    "expected_answer": "Film-production company pairs present in the graph."
+  }
+]

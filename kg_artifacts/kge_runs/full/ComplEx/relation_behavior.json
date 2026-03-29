@@ -1,0 +1,133 @@
+{
+  "symmetric_relations": [
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P86",
+      "label": "P86",
+      "symmetry_score": 0.0,
+      "count": 1802
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P161",
+      "label": "P161",
+      "symmetry_score": 0.0,
+      "count": 24140
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P162",
+      "label": "P162",
+      "symmetry_score": 0.0,
+      "count": 2126
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P136",
+      "label": "P136",
+      "symmetry_score": 0.0,
+      "count": 5616
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P1040",
+      "label": "P1040",
+      "symmetry_score": 0.0,
+      "count": 1250
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P462",
+      "label": "P462",
+      "symmetry_score": 0.0,
+      "count": 1516
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P57",
+      "label": "P57",
+      "symmetry_score": 0.0,
+      "count": 2807
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P58",
+      "label": "P58",
+      "symmetry_score": 0.0,
+      "count": 2638
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P495",
+      "label": "P495",
+      "symmetry_score": 0.0,
+      "count": 2816
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P31",
+      "label": "P31",
+      "symmetry_score": 0.0,
+      "count": 4331
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P840",
+      "label": "P840",
+      "symmetry_score": 0.0,
+      "count": 1043
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P179",
+      "label": "P179",
+      "symmetry_score": 0.0,
+      "count": 1159
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P364",
+      "label": "P364",
+      "symmetry_score": 0.0,
+      "count": 2224
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P856",
+      "label": "P856",
+      "symmetry_score": 0.0,
+      "count": 1112
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P344",
+      "label": "P344",
+      "symmetry_score": 0.0,
+      "count": 1436
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P750",
+      "label": "P750",
+      "symmetry_score": 0.0,
+      "count": 1817
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P272",
+      "label": "P272",
+      "symmetry_score": 0.0,
+      "count": 1730
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P915",
+      "label": "P915",
+      "symmetry_score": 0.0,
+      "count": 1223
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P437",
+      "label": "P437",
+      "symmetry_score": 0.0,
+      "count": 891
+    },
+    {
+      "relation": "http://www.wikidata.org/prop/direct/P166",
+      "label": "P166",
+      "symmetry_score": 0.0,
+      "count": 1670
+    }
+  ],
+  "inverse_candidates": [
+    {
+      "relation_1": "http://www.wikidata.org/prop/direct/P156",
+      "relation_2": "http://www.wikidata.org/prop/direct/P155",
+      "label_1": "P156",
+      "label_2": "P155",
+      "inverse_score": 0.2222222222222222
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "triples": 146843,
+  "entities": 32602,
+  "relations": 70,
+  "seed_entities_used": 63,
+  "film_seed_entities_used": 2,
+  "linked_films_total": 2,
+  "property_whitelist_size": 21,
+  "adaptive_property_count": 60,
+  "discovered_films": 3500
+}

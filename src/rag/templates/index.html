@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lab 6 RAG Web UI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f5f7fb; color: #111827; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 24px; }
+    .card { background: #ffffff; border-radius: 14px; padding: 20px; box-shadow: 0 8px 30px rgba(0,0,0,0.08); margin-bottom: 18px; }
+    textarea { width: 100%; min-height: 96px; border-radius: 10px; border: 1px solid #d1d5db; padding: 12px; font-size: 15px; }
+    button { padding: 12px 18px; border: none; border-radius: 10px; background: #111827; color: white; cursor: pointer; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .meta { color: #4b5563; font-size: 14px; margin-bottom: 8px; }
+    pre { white-space: pre-wrap; background: #0f172a; color: #e5e7eb; padding: 14px; border-radius: 10px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; background: white; }
+    th, td { border-bottom: 1px solid #e5e7eb; padding: 10px; text-align: left; font-size: 14px; vertical-align: top; }
+    .chip { display: inline-block; padding: 4px 8px; border-radius: 999px; background: #e5e7eb; font-size: 12px; }
+    .ok { background: #dcfce7; }
+    .warn { background: #fee2e2; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Lab 6 — RAG over RDF/SPARQL</h1>
+      <div class="meta">Model: {{ model }} · Graph: {{ graph_path }} · Triples: {{ triple_count }}</div>
+      <form method="post">
+        <label for="question"><strong>Ask a question</strong></label>
+        <textarea id="question" name="question" placeholder="Example: Which entities in the graph are typed as film?">{{ question }}</textarea>
+        <div style="margin-top:12px;">
+          <button type="submit">Run baseline + RAG</button>
+        </div>
+      </form>
+    </div>
+
+    {% if rag_result %}
+    <div class="grid">
+      <div class="card">
+        <h2>Baseline answer</h2>
+        <pre>{{ baseline_answer }}</pre>
+      </div>
+
+      <div class="card">
+        <h2>RAG answer</h2>
+        <div class="meta">
+          {% if rag_result.error %}
+            <span class="chip warn">Execution error</span>
+          {% else %}
+            <span class="chip ok">Execution ok</span>
+          {% endif %}
+          {% if rag_result.repaired %}
+            <span class="chip">Self-repair used</span>
+          {% endif %}
+          <span class="chip">Rows: {{ rag_result.row_count }}</span>
+        </div>
+        <h3>Generated SPARQL</h3>
+        <pre>{{ rag_result.query }}</pre>
+
+        {% if rag_result.error %}
+          <h3>Error</h3>
+          <pre>{{ rag_result.error }}</pre>
+        {% endif %}
+
+        {% if rag_result.rows %}
+          <h3>Results</h3>
+          <table>
+            <thead>
+              <tr>
+                {% for col in rag_result.vars %}
+                  <th>{{ col }}</th>
+                {% endfor %}
+              </tr>
+            </thead>
+            <tbody>
+              {% for row in rag_result.rows %}
+                <tr>
+                  {% for cell in row %}
+                    <td>{{ cell }}</td>
+                  {% endfor %}
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        {% else %}
+          <p>No rows returned.</p>
+        {% endif %}
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</body>
+</html>

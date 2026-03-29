@@ -1,0 +1,132 @@
+@prefix kg: <http://example.org/filmkg/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kg:DateMention a owl:Class ;
+    rdfs:label "DateMention" ;
+    rdfs:subClassOf kg:Entity .
+
+<http://example.org/filmkg/relation/awardReceived> a owl:ObjectProperty ;
+    rdfs:label "awardReceived" ;
+    rdfs:domain kg:Entity ;
+    rdfs:range kg:Entity .
+
+<http://example.org/filmkg/relation/basedOn> a owl:ObjectProperty ;
+    rdfs:label "basedOn" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:CreativeWork .
+
+<http://example.org/filmkg/relation/cinematographyBy> a owl:ObjectProperty ;
+    rdfs:label "cinematographyBy" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Person .
+
+<http://example.org/filmkg/relation/countryOfOrigin> a owl:ObjectProperty ;
+    rdfs:label "countryOfOrigin" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Place .
+
+<http://example.org/filmkg/relation/directedBy> a owl:ObjectProperty ;
+    rdfs:label "directedBy" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Person .
+
+<http://example.org/filmkg/relation/distributedBy> a owl:ObjectProperty ;
+    rdfs:label "distributedBy" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Organization .
+
+<http://example.org/filmkg/relation/editedBy> a owl:ObjectProperty ;
+    rdfs:label "editedBy" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Person .
+
+<http://example.org/filmkg/relation/filmingLocation> a owl:ObjectProperty ;
+    rdfs:label "filmingLocation" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Place .
+
+<http://example.org/filmkg/relation/followedBy> a owl:ObjectProperty ;
+    rdfs:label "followedBy" ;
+    rdfs:domain kg:CreativeWork ;
+    rdfs:range kg:CreativeWork .
+
+<http://example.org/filmkg/relation/follows> a owl:ObjectProperty ;
+    rdfs:label "follows" ;
+    rdfs:domain kg:CreativeWork ;
+    rdfs:range kg:CreativeWork .
+
+<http://example.org/filmkg/relation/genre> a owl:ObjectProperty ;
+    rdfs:label "genre" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Entity .
+
+<http://example.org/filmkg/relation/musicBy> a owl:ObjectProperty ;
+    rdfs:label "musicBy" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Person .
+
+<http://example.org/filmkg/relation/narrativeLocation> a owl:ObjectProperty ;
+    rdfs:label "narrativeLocation" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Place .
+
+<http://example.org/filmkg/relation/originalLanguage> a owl:ObjectProperty ;
+    rdfs:label "originalLanguage" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Entity .
+
+<http://example.org/filmkg/relation/producedBy> a owl:ObjectProperty ;
+    rdfs:label "producedBy" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Person .
+
+<http://example.org/filmkg/relation/productionCompany> a owl:ObjectProperty ;
+    rdfs:label "productionCompany" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Organization .
+
+<http://example.org/filmkg/relation/releaseDate> a owl:DatatypeProperty ;
+    rdfs:label "releaseDate" ;
+    rdfs:domain kg:Film ;
+    rdfs:range xsd:string .
+
+<http://example.org/filmkg/relation/screenplayBy> a owl:ObjectProperty ;
+    rdfs:label "screenplayBy" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Person .
+
+<http://example.org/filmkg/relation/starring> a owl:ObjectProperty ;
+    rdfs:label "starring" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Person .
+
+<http://example.org/filmkg/relation/writtenBy> a owl:ObjectProperty ;
+    rdfs:label "writtenBy" ;
+    rdfs:domain kg:Film ;
+    rdfs:range kg:Person .
+
+kg:Organization a owl:Class ;
+    rdfs:label "Organization" ;
+    rdfs:subClassOf kg:Entity .
+
+kg:Place a owl:Class ;
+    rdfs:label "Place" ;
+    rdfs:subClassOf kg:Entity .
+
+kg:CreativeWork a owl:Class ;
+    rdfs:label "CreativeWork" ;
+    rdfs:subClassOf kg:Entity .
+
+kg:Person a owl:Class ;
+    rdfs:label "Person" ;
+    rdfs:subClassOf kg:Entity .
+
+kg:Entity a owl:Class ;
+    rdfs:label "Entity" .
+
+kg:Film a owl:Class ;
+    rdfs:label "Film" ;
+    rdfs:subClassOf kg:CreativeWork .
+

@@ -1,0 +1,10 @@
+{
+  "dataset": "50k",
+  "triples": 50000,
+  "train_triples": 40000,
+  "valid_triples": 5000,
+  "test_triples": 5000,
+  "entities": 21066,
+  "relations": 26,
+  "entities_only_outside_train": 0
+}

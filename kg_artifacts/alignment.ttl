@@ -1,0 +1,139 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/filmkg/entity/1> owl:sameAs <http://www.wikidata.org/entity/Q199> .
+
+<http://example.org/filmkg/entity/2> owl:sameAs <http://www.wikidata.org/entity/Q200> .
+
+<http://example.org/filmkg/entity/3> owl:sameAs <http://www.wikidata.org/entity/Q201> .
+
+<http://example.org/filmkg/entity/3_5> owl:sameAs <http://www.wikidata.org/entity/Q6116798> .
+
+<http://example.org/filmkg/entity/Adam_Driver> owl:sameAs <http://www.wikidata.org/entity/Q4678990> .
+
+<http://example.org/filmkg/entity/Ajey> owl:sameAs <http://www.wikidata.org/entity/Q137700614> .
+
+<http://example.org/filmkg/entity/Anna> owl:sameAs <http://www.wikidata.org/entity/Q666578> .
+
+<http://example.org/filmkg/entity/Arjun_S_O_Vyjayanthi> owl:sameAs <http://www.wikidata.org/entity/Q133895449> .
+
+<http://example.org/filmkg/entity/Caitlin_Fang> owl:sameAs <http://www.wikidata.org/entity/Q110405283> .
+
+<http://example.org/filmkg/entity/Cast> owl:sameAs <http://www.wikidata.org/entity/Q470888> .
+
+<http://example.org/filmkg/entity/Chaitali_Joshi> owl:sameAs <http://www.wikidata.org/entity/Q87901214> .
+
+<http://example.org/filmkg/entity/Chatterjee> owl:sameAs <http://www.wikidata.org/entity/Q21492867> .
+
+<http://example.org/filmkg/entity/Creature> owl:sameAs <http://www.wikidata.org/entity/Q1274979> .
+
+<http://example.org/filmkg/entity/Diya> owl:sameAs <http://www.wikidata.org/entity/Q20001873> .
+
+<http://example.org/filmkg/entity/Doug_Jones> owl:sameAs <http://www.wikidata.org/entity/Q461309> .
+
+<http://example.org/filmkg/entity/Dreamboi> owl:sameAs <http://www.wikidata.org/entity/Q136558783> .
+
+<http://example.org/filmkg/entity/Elordi> owl:sameAs <http://www.wikidata.org/entity/Q106301196> .
+
+<http://example.org/filmkg/entity/Elvis> owl:sameAs <http://www.wikidata.org/entity/Q1174817> .
+
+<http://example.org/filmkg/entity/F1> owl:sameAs <http://www.wikidata.org/entity/Q1437614> .
+
+<http://example.org/filmkg/entity/Flower_Girl> owl:sameAs <http://www.wikidata.org/entity/Q16257427> .
+
+<http://example.org/filmkg/entity/Franklin_Richards> owl:sameAs <http://www.wikidata.org/entity/Q2624716> .
+
+<http://example.org/filmkg/entity/Gabriele_D_Annunzio> owl:sameAs <http://www.wikidata.org/entity/Q193236> .
+
+<http://example.org/filmkg/entity/George_Clooney> owl:sameAs <http://www.wikidata.org/entity/Q23844> .
+
+<http://example.org/filmkg/entity/Hamnet> owl:sameAs <http://www.wikidata.org/entity/Q18571901> .
+
+<http://example.org/filmkg/entity/Hegde> owl:sameAs <http://www.wikidata.org/entity/Q5698306> .
+
+<http://example.org/filmkg/entity/Hou> owl:sameAs <http://www.wikidata.org/entity/Q42034021> .
+
+<http://example.org/filmkg/entity/James_Mottram> owl:sameAs <http://www.wikidata.org/entity/Q130340435> .
+
+<http://example.org/filmkg/entity/Jarmusch> owl:sameAs <http://www.wikidata.org/entity/Q94327032> .
+
+<http://example.org/filmkg/entity/John_Krasinski> owl:sameAs <http://www.wikidata.org/entity/Q313039> .
+
+<http://example.org/filmkg/entity/Juliet_Doherty> owl:sameAs <http://www.wikidata.org/entity/Q134740318> .
+
+<http://example.org/filmkg/entity/Kapoor> owl:sameAs <http://www.wikidata.org/entity/Q30727949> .
+
+<http://example.org/filmkg/entity/Kathryn_Janeway> owl:sameAs <http://www.wikidata.org/entity/Q305387> .
+
+<http://example.org/filmkg/entity/Kaushal> owl:sameAs <http://www.wikidata.org/entity/Q109462801> .
+
+<http://example.org/filmkg/entity/Kramer_Morgenthau> owl:sameAs <http://www.wikidata.org/entity/Q1786409> .
+
+<http://example.org/filmkg/entity/Matthew_James_Wilkinson> owl:sameAs <http://www.wikidata.org/entity/Q123197502> .
+
+<http://example.org/filmkg/entity/Montgomery> owl:sameAs <http://www.wikidata.org/entity/Q29364> .
+
+<http://example.org/filmkg/entity/Mulgrew> owl:sameAs <http://www.wikidata.org/entity/Q21491298> .
+
+<http://example.org/filmkg/entity/New_Faces> owl:sameAs <http://www.wikidata.org/entity/Q17015849> .
+
+<http://example.org/filmkg/entity/Onah> owl:sameAs <http://www.wikidata.org/entity/Q97751206> .
+
+<http://example.org/filmkg/entity/Pat_Daniels> owl:sameAs <http://www.wikidata.org/entity/Q123253314> .
+
+<http://example.org/filmkg/entity/Prabhas> owl:sameAs <http://www.wikidata.org/entity/Q3136554> .
+
+<http://example.org/filmkg/entity/Rana_Daggubati> owl:sameAs <http://www.wikidata.org/entity/Q3418709> .
+
+<http://example.org/filmkg/entity/Reed> owl:sameAs <http://www.wikidata.org/entity/Q2136484> .
+
+<http://example.org/filmkg/entity/Reed_Richards> owl:sameAs <http://www.wikidata.org/entity/Q63761245> .
+
+<http://example.org/filmkg/entity/Rishab_Shetty> owl:sameAs <http://www.wikidata.org/entity/Q23761826> .
+
+<http://example.org/filmkg/entity/Sam_Abbas> owl:sameAs <http://www.wikidata.org/entity/Q56334062> .
+
+<http://example.org/filmkg/entity/Scott_Eastwood> owl:sameAs <http://www.wikidata.org/entity/Q1320494> .
+
+<http://example.org/filmkg/entity/Shaitan_Singh> owl:sameAs <http://www.wikidata.org/entity/Q58421880> .
+
+<http://example.org/filmkg/entity/Shu_Qi> owl:sameAs <http://www.wikidata.org/entity/Q233859> .
+
+<http://example.org/filmkg/entity/Singh> owl:sameAs <http://www.wikidata.org/entity/Q2289233> .
+
+<http://example.org/filmkg/entity/Smosh> owl:sameAs <http://www.wikidata.org/entity/Q621606> .
+
+<http://example.org/filmkg/entity/Tatiana> owl:sameAs <http://www.wikidata.org/entity/Q1317239> .
+
+<http://example.org/filmkg/entity/Telugucinema_com> owl:sameAs <http://www.wikidata.org/entity/Q113827550> .
+
+<http://example.org/filmkg/entity/Ty_Burr> owl:sameAs <http://www.wikidata.org/entity/Q3542638> .
+
+<http://example.org/filmkg/entity/Van_Sant> owl:sameAs <http://www.wikidata.org/entity/Q94572571> .
+
+<http://example.org/filmkg/entity/Wolfs> owl:sameAs <http://www.wikidata.org/entity/Q116470707> .
+
+<http://example.org/filmkg/entity/del_Toro> owl:sameAs <http://www.wikidata.org/entity/Q14324808> .
+
+<http://example.org/filmkg/entity/four> owl:sameAs <http://www.wikidata.org/entity/Q925222> .
+
+<http://example.org/filmkg/entity/six> owl:sameAs <http://www.wikidata.org/entity/Q2321277> .
+
+<http://example.org/filmkg/relation/awardReceived> owl:equivalentProperty <http://www.wikidata.org/prop/direct/P166> .
+
+<http://example.org/filmkg/relation/directedBy> owl:equivalentProperty <http://www.wikidata.org/prop/direct/P57> .
+
+<http://example.org/filmkg/relation/narrativeLocation> owl:equivalentProperty <http://www.wikidata.org/prop/direct/P840> .
+
+<http://example.org/filmkg/relation/producedBy> owl:equivalentProperty <http://www.wikidata.org/prop/direct/P162> .
+
+<http://example.org/filmkg/relation/productionCompany> owl:equivalentProperty <http://www.wikidata.org/prop/direct/P272> .
+
+<http://example.org/filmkg/relation/release> rdfs:subPropertyOf <http://www.wikidata.org/prop/direct/P577> .
+
+<http://example.org/filmkg/relation/releaseDate> rdfs:subPropertyOf <http://www.wikidata.org/prop/direct/P577> .
+
+<http://example.org/filmkg/relation/starring> owl:equivalentProperty <http://www.wikidata.org/prop/direct/P161> .
+
+<http://example.org/filmkg/relation/writtenBy> owl:equivalentProperty <http://www.wikidata.org/prop/direct/P58> .
+

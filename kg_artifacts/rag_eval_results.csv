@@ -1,0 +1,74 @@
+question,expected_answer,baseline_answer,sparql_query,repaired,row_count,rag_error,rag_rows_json
+Which genres are the most frequent among films in the graph?,"The most frequent genres associated with films in the graph, ideally with their counts.","To answer this question accurately, I would need more information such as details about which graph you're referring to or any specific data from it. However, since no graph is attached and there's no additional context provided, I can only respond based on a general understanding.
+
+If we were to analyze a typical film genre distribution in most entertainment industry graphs, the genres that are often the most frequent include:
+
+1. **Drama** - Often considered one of the most popular and versatile genres.
+2. **Action/Adventure** - These tend to be high-budget films with wide appeal.
+3. **Comedy** - A popular choice for audiences seeking entertainment.
+
+If you could provide more specific details about the graph or data set, I would be able to give a more precise answer.","PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+SELECT ?genre (COUNT(DISTINCT ?film) AS ?count)
+WHERE {
+  ?film wdt:P136 ?genre .
+}
+GROUP BY ?genre
+ORDER BY DESC(?count)
+LIMIT 50",False,50,,"[[""http://www.wikidata.org/entity/Q959790"", ""1526""], [""http://www.wikidata.org/entity/Q130232"", ""884""], [""http://www.wikidata.org/entity/Q2484376"", ""697""], [""http://www.wikidata.org/entity/Q188473"", ""424""], [""http://www.wikidata.org/entity/Q860626"", ""400""], [""http://www.wikidata.org/entity/Q1200678"", ""210""], [""http://www.wikidata.org/entity/Q157443"", ""186""], [""http://www.wikidata.org/entity/Q200092"", ""179""], [""http://www.wikidata.org/entity/Q319221"", ""159""], [""http://www.wikidata.org/entity/Q471839"", ""146""], [""http://www.wikidata.org/entity/Q21010853"", ""131""], [""http://www.wikidata.org/entity/Q52207399"", ""128""], [""http://www.wikidata.org/entity/Q1054574"", ""123""], [""http://www.wikidata.org/entity/Q157394"", ""108""], [""http://www.wikidata.org/entity/Q859369"", ""99""], [""http://www.wikidata.org/entity/Q226730"", ""97""], [""http://www.wikidata.org/entity/Q842256"", ""76""], [""http://www.wikidata.org/entity/Q19367312"", ""71""], [""http://www.wikidata.org/entity/Q645928"", ""67""], [""http://www.wikidata.org/entity/Q1146335"", ""54""]]"
+Which countries appear most often as country of origin for films?,"The most frequent countries of origin for films, ideally with their counts.","To provide an accurate answer, I would need to look up the latest data on film production and distribution, which is beyond my current capabilities. However, based on historical trends and recent global film industries, some countries that frequently appear as the country of origin for films include:
+
+1. **United States**: The U.S. dominates in both Hollywood blockbusters and independent films.
+2. **India (India)**: Known for its massive film industry called Bollywood, which produces a significant number of films each year.
+3. **China**: With a growing film industry that is producing an increasing number of box-office hits.
+4. **United Kingdom**: A major player in both high-budget and independent cinema.
+5. **Canada**: Home to the Toronto International Film Festival and a hub for various film productions.
+
+These countries often top lists due to their significant production output, industry infrastructure, and global market presence. However, other countries like France, Germany, Australia, Japan, and South Korea also contribute substantially to international film production and distribution.","PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+SELECT ?country (COUNT(DISTINCT ?film) AS ?originCount)
+WHERE {
+  ?film wdt:P495 ?country .
+}
+GROUP BY ?country
+ORDER BY DESC(?originCount)
+LIMIT 50",False,50,,"[[""http://www.wikidata.org/entity/Q30"", ""1784""], [""http://www.wikidata.org/entity/Q183"", ""661""], [""http://www.wikidata.org/entity/Q668"", ""364""], [""http://www.wikidata.org/entity/Q145"", ""227""], [""http://www.wikidata.org/entity/Q16957"", ""147""], [""http://www.wikidata.org/entity/Q142"", ""128""], [""http://www.wikidata.org/entity/Q16"", ""102""], [""http://www.wikidata.org/entity/Q17"", ""72""], [""http://www.wikidata.org/entity/Q1033"", ""61""], [""http://www.wikidata.org/entity/Q38"", ""52""], [""http://www.wikidata.org/entity/Q40"", ""42""], [""http://www.wikidata.org/entity/Q408"", ""37""], [""http://www.wikidata.org/entity/Q34"", ""29""], [""http://www.wikidata.org/entity/Q15180"", ""27""], [""http://www.wikidata.org/entity/Q29"", ""24""], [""http://www.wikidata.org/entity/Q159"", ""20""], [""http://www.wikidata.org/entity/Q213"", ""16""], [""http://www.wikidata.org/entity/Q35"", ""15""], [""http://www.wikidata.org/entity/Q884"", ""13""], [""http://www.wikidata.org/entity/Q39"", ""13""]]"
+Which original languages are associated with films in the graph?,The original languages linked to films in the graph.,"I'm sorry, but I don't see any graph attached to your question. Could you please provide more context or details about the graph you're referring to, so I can better assist you with your query? Specifically, what kind of graph is it (e.g., a chart, a network diagram), and what does it show regarding films?","PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+SELECT ?film ?language WHERE { 
+    ?film wdt:P364 ?language .
+} LIMIT 50",False,50,,"[[""http://www.wikidata.org/entity/Q1049139"", ""http://www.wikidata.org/entity/Q7033959""], [""http://www.wikidata.org/entity/Q60792"", ""http://www.wikidata.org/entity/Q7033959""], [""http://www.wikidata.org/entity/Q45318"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q112263946"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q276343"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q2413917"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q1095191"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q113201954"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q124813515"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q2055362"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q128930"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q64353418"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q319061"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q26265"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q45672"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q4271404"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q765579"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q23010088"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q94284"", ""http://www.wikidata.org/entity/Q1860""], [""http://www.wikidata.org/entity/Q2252695"", ""http://www.wikidata.org/entity/Q1860""]]"
+Which actors appear in more than four films in the graph? Return the actor and the number of films.,"Actors who appear in more than four films, together with the number of films they appear in.","To answer this question accurately, I would need to see the specific graph or have details about the films and actors involved. Since you haven't provided a graph or related information, I can't directly determine which actors appear in more than four films.
+
+However, I can give you an example based on common scenarios. For instance, if we had a dataset with the following film appearances:
+
+- Actor A: 5 films
+- Actor B: 3 films
+- Actor C: 6 films
+- Actor D: 2 films
+
+Based on this fabricated example, the actors who appear in more than four films would be Actor A and Actor C.
+
+If you can provide the specific details or the graph data, I'd be happy to help identify which actors meet the criteria.","PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+SELECT ?actor (COUNT(DISTINCT ?film) AS ?filmCount)
+WHERE {
+  ?film wdt:P161 ?actor .
+}
+GROUP BY ?actor
+HAVING (COUNT(DISTINCT ?film) > 4)",False,713,,"[[""http://www.wikidata.org/entity/Q1224252"", ""6""], [""http://www.wikidata.org/entity/Q42229"", ""7""], [""http://www.wikidata.org/entity/Q42869"", ""11""], [""http://www.wikidata.org/entity/Q97010"", ""5""], [""http://www.wikidata.org/entity/Q97500"", ""7""], [""http://www.wikidata.org/entity/Q45542"", ""6""], [""http://www.wikidata.org/entity/Q63062"", ""48""], [""http://www.wikidata.org/entity/Q361610"", ""7""], [""http://www.wikidata.org/entity/Q210094"", ""6""], [""http://www.wikidata.org/entity/Q3520690"", ""89""], [""http://www.wikidata.org/entity/Q123068"", ""14""], [""http://www.wikidata.org/entity/Q215017"", ""7""], [""http://www.wikidata.org/entity/Q76385"", ""28""], [""http://www.wikidata.org/entity/Q97508"", ""47""], [""http://www.wikidata.org/entity/Q4573"", ""10""], [""http://www.wikidata.org/entity/Q313956"", ""6""], [""http://www.wikidata.org/entity/Q498190"", ""27""], [""http://www.wikidata.org/entity/Q1429586"", ""5""], [""http://www.wikidata.org/entity/Q807546"", ""5""], [""http://www.wikidata.org/entity/Q29092"", ""7""]]"
+Show films with their production companies.,Film-production company pairs present in the graph.,"Sure, I'll provide some examples of films along with their production companies. Here are a few popular ones:
+
+1. **Avengers: Endgame** - Marvel Studios
+2. **The Lion King (2019)** - Walt Disney Pictures
+3. **Inception** - Warner Bros. Pictures and Legendary Pictures
+4. **Titanic** - Paramount Pictures
+5. **Juno** - Fox Searchlight Pictures
+6. **Star Wars: The Force Awakens** - Lucasfilm Ltd.
+7. **Avengers: Age of Ultron** - Marvel Studios
+8. **The Grand Budapest Hotel** - Focus Features and Walt Disney Studios Motion Pictures
+9. **Furious 7** - Universal Pictures and China Wanda Group
+10. **Interstellar** - Warner Bros. Pictures
+
+These are just a few examples, but they illustrate how different films can have various production companies involved in their creation.","PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+SELECT ?film ?productionCompany WHERE { 
+  ?film wdt:P31 wd:Q11424 ;
+        wdt:P272 ?productionCompany .
+}
+LIMIT 50",False,50,,"[[""http://www.wikidata.org/entity/Q104123"", ""http://www.wikidata.org/entity/Q300323""], [""http://www.wikidata.org/entity/Q104123"", ""http://www.wikidata.org/entity/Q3177524""], [""http://www.wikidata.org/entity/Q104123"", ""http://www.wikidata.org/entity/Q465449""], [""http://www.wikidata.org/entity/Q203574"", ""http://www.wikidata.org/entity/Q5448886""], [""http://www.wikidata.org/entity/Q203574"", ""http://www.wikidata.org/entity/Q2138792""], [""http://www.wikidata.org/entity/Q203574"", ""http://www.wikidata.org/entity/Q2407366""], [""http://www.wikidata.org/entity/Q13423400"", ""http://www.wikidata.org/entity/Q2902139""], [""http://www.wikidata.org/entity/Q13423400"", ""http://www.wikidata.org/entity/Q109677844""], [""http://www.wikidata.org/entity/Q107325"", ""http://www.wikidata.org/entity/Q186941""], [""http://www.wikidata.org/entity/Q107325"", ""http://www.wikidata.org/entity/Q467348""], [""http://www.wikidata.org/entity/Q244929"", ""http://www.wikidata.org/entity/Q186941""], [""http://www.wikidata.org/entity/Q205321"", ""http://www.wikidata.org/entity/Q168383""], [""http://www.wikidata.org/entity/Q207130"", ""http://www.wikidata.org/entity/Q4879144""], [""http://www.wikidata.org/entity/Q207130"", ""http://www.wikidata.org/entity/Q3005562""], [""http://www.wikidata.org/entity/Q157975"", ""http://www.wikidata.org/entity/Q262930""], [""http://www.wikidata.org/entity/Q157975"", ""http://www.wikidata.org/entity/Q107812502""], [""http://www.wikidata.org/entity/Q232248"", ""http://www.wikidata.org/entity/Q434841""], [""http://www.wikidata.org/entity/Q244257"", ""http://www.wikidata.org/entity/Q16672882""], [""http://www.wikidata.org/entity/Q244257"", ""http://www.wikidata.org/entity/Q28252""], [""http://www.wikidata.org/entity/Q110203"", ""http://www.wikidata.org/entity/Q159846""]]"

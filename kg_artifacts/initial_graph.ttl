@@ -1,0 +1,333 @@
+@prefix kg: <http://example.org/filmkg/> .
+@prefix ns1: <http://example.org/filmkg/relation/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://example.org/filmkg/entity/Ada_Scott> a kg:Person ;
+    rdfs:label "Ada Scott" ;
+    ns1:starring <http://example.org/filmkg/entity/Franklin_Richards> .
+
+<http://example.org/filmkg/entity/Adam_Driver> a kg:Person ;
+    rdfs:label "Adam Driver" ;
+    ns1:starring <http://example.org/filmkg/entity/Reed> .
+
+<http://example.org/filmkg/entity/Antagoni_Shetty> a kg:Person ;
+    rdfs:label "Antagoni Shetty" ;
+    ns1:starring <http://example.org/filmkg/entity/Rishab_Shetty> .
+
+<http://example.org/filmkg/entity/Cast> a kg:Person ;
+    rdfs:label "Cast" ;
+    ns1:starring <http://example.org/filmkg/entity/Caitlin_Fang> .
+
+<http://example.org/filmkg/entity/Cast_Actors> a kg:Organization ;
+    rdfs:label "Cast Actors" ;
+    ns1:starring <http://example.org/filmkg/entity/Gabriele_D_Annunzio> .
+
+<http://example.org/filmkg/entity/Chaitali_Joshi> a kg:Person ;
+    rdfs:label "Chaitali Joshi" ;
+    ns1:awardReceived <http://example.org/filmkg/entity/3_5> .
+
+<http://example.org/filmkg/entity/Chatterjee> a kg:Person ;
+    rdfs:label "Chatterjee" ;
+    ns1:starring <http://example.org/filmkg/entity/Bhavani_Pathak> .
+
+<http://example.org/filmkg/entity/Dan_Jolin> a kg:Person ;
+    rdfs:label "Dan Jolin" ;
+    ns1:awardReceived <http://example.org/filmkg/entity/four> .
+
+<http://example.org/filmkg/entity/Dances_With_Films_New_York> a kg:Film ;
+    rdfs:label "Dances With Films: New York" ;
+    ns1:productionCompany <http://example.org/filmkg/entity/the_Industry_Choice_Award> .
+
+<http://example.org/filmkg/entity/Elordi> a kg:Person ;
+    rdfs:label "Elordi" ;
+    ns1:starring <http://example.org/filmkg/entity/Creature> .
+
+<http://example.org/filmkg/entity/Flower_Girl> a kg:Film ;
+    rdfs:label "Flower Girl" ;
+    ns1:productionCompany <http://example.org/filmkg/entity/rom_com> .
+
+<http://example.org/filmkg/entity/Fourth_Chance_Productions> a kg:Organization ;
+    rdfs:label "Fourth Chance Productions" ;
+    ns1:awardReceived <http://example.org/filmkg/entity/7_7_million> .
+
+<http://example.org/filmkg/entity/Hegde> a kg:Organization ;
+    rdfs:label "Hegde" ;
+    ns1:starring <http://example.org/filmkg/entity/Diya> .
+
+<http://example.org/filmkg/entity/Hou> a kg:Person ;
+    rdfs:label "Hou" ;
+    ns1:starring <http://example.org/filmkg/entity/Shu_Qi> .
+
+<http://example.org/filmkg/entity/James_Mottram> a kg:Person ;
+    rdfs:label "James Mottram" ;
+    ns1:awardReceived <http://example.org/filmkg/entity/1> .
+
+<http://example.org/filmkg/entity/John_Krasinski> a kg:Person ;
+    rdfs:label "John Krasinski" ;
+    ns1:starring <http://example.org/filmkg/entity/Reed_Richards> .
+
+<http://example.org/filmkg/entity/Juliet_Doherty> a kg:Person ;
+    rdfs:label "Juliet Doherty" ;
+    ns1:starring <http://example.org/filmkg/entity/Tatiana> .
+
+<http://example.org/filmkg/entity/Kalpeshraj_Kubal> a kg:Person ;
+    rdfs:label "Kalpeshraj Kubal" ;
+    ns1:awardReceived <http://example.org/filmkg/entity/3> .
+
+<http://example.org/filmkg/entity/Kapoor> a kg:Place ;
+    rdfs:label "Kapoor" ;
+    ns1:writtenBy <http://example.org/filmkg/entity/Operation_Dhurandhar> .
+
+<http://example.org/filmkg/entity/Kaushal> a kg:Person ;
+    rdfs:label "Kaushal" ;
+    ns1:starring <http://example.org/filmkg/entity/Sambhaji> .
+
+<http://example.org/filmkg/entity/La_novia_de_pap> a kg:Film ;
+    rdfs:label "La novia de papá\"" ;
+    ns1:starring <http://example.org/filmkg/entity/Anna> .
+
+<http://example.org/filmkg/entity/Lachmi_Deb_Roy_Firstpost> a kg:Person ;
+    rdfs:label "Lachmi Deb Roy Firstpost" ;
+    ns1:awardReceived <http://example.org/filmkg/entity/3> .
+
+<http://example.org/filmkg/entity/Manohla_Dargis_of> a kg:Film ;
+    rdfs:label "Manohla Dargis of" ;
+    ns1:narrativeLocation <http://example.org/filmkg/entity/F1> .
+
+<http://example.org/filmkg/entity/Mike_Goodridge> a kg:Person ;
+    rdfs:label "Mike Goodridge" ;
+    ns1:producedBy <http://example.org/filmkg/entity/Matthew_James_Wilkinson> .
+
+<http://example.org/filmkg/entity/Monica_Castillo> a kg:Person ;
+    rdfs:label "Monica Castillo" ;
+    ns1:awardReceived "4" .
+
+<http://example.org/filmkg/entity/Mulgrew> a kg:Organization ;
+    rdfs:label "Mulgrew" ;
+    ns1:starring <http://example.org/filmkg/entity/Kathryn_Janeway> .
+
+<http://example.org/filmkg/entity/Onah> a kg:Person ;
+    rdfs:label "Onah" ;
+    ns1:directedBy <http://example.org/filmkg/entity/Kramer_Morgenthau> .
+
+<http://example.org/filmkg/entity/Pete_Hammond> a kg:Person ;
+    rdfs:label "Pete Hammond" ;
+    ns1:writtenBy <http://example.org/filmkg/entity/Hamnet> .
+
+<http://example.org/filmkg/entity/Phil_de_Semiyen_of_Time_Out> a kg:Organization ;
+    rdfs:label "Phil de Semiyen of Time Out" ;
+    ns1:writtenBy <http://example.org/filmkg/entity/Jarmusch> .
+
+<http://example.org/filmkg/entity/Rana_Daggubati> a kg:Person ;
+    rdfs:label "Rana Daggubati" ;
+    ns1:starring <http://example.org/filmkg/entity/Prabhas> .
+
+<http://example.org/filmkg/entity/Release_Theatrical_Eleven> a kg:Organization ;
+    rdfs:label "Release Theatrical Eleven" ;
+    ns1:releaseDate "16 May 2025" .
+
+<http://example.org/filmkg/entity/Sam_Abbas> a kg:Person ;
+    rdfs:label "Sam Abbas" ;
+    ns1:directedBy <http://example.org/filmkg/entity/New_Faces> .
+
+<http://example.org/filmkg/entity/Scott_Eastwood> a kg:Person ;
+    rdfs:label "Scott Eastwood" ;
+    ns1:awardReceived <http://example.org/filmkg/entity/5_863_392> .
+
+<http://example.org/filmkg/entity/Shaitan_Singh> a kg:Person ;
+    rdfs:label "Shaitan Singh" ;
+    ns1:awardReceived <http://example.org/filmkg/entity/the_Param_Vir_Chakra> .
+
+<http://example.org/filmkg/entity/Simon_Abrams> a kg:Person ;
+    rdfs:label "Simon Abrams" ;
+    ns1:awardReceived <http://example.org/filmkg/entity/2> .
+
+<http://example.org/filmkg/entity/Singh> a kg:Place ;
+    rdfs:label "Singh" ;
+    ns1:writtenBy <http://example.org/filmkg/entity/Dreamboi> .
+
+<http://example.org/filmkg/entity/Smosh> a kg:Organization ;
+    rdfs:label "Smosh" ;
+    ns1:starring <http://example.org/filmkg/entity/Olivia_Sui> .
+
+<http://example.org/filmkg/entity/Sportscaster_Dan_Patrick> a kg:Person ;
+    rdfs:label "Sportscaster Dan Patrick" ;
+    ns1:starring <http://example.org/filmkg/entity/Pat_Daniels> .
+
+<http://example.org/filmkg/entity/Telugucinema_com> a kg:Organization ;
+    rdfs:label "Telugucinema.com" ;
+    ns1:writtenBy <http://example.org/filmkg/entity/Arjun_S_O_Vyjayanthi> .
+
+<http://example.org/filmkg/entity/The_Monk_Who_Became> a kg:Film ;
+    rdfs:label "The Monk Who Became" ;
+    ns1:starring <http://example.org/filmkg/entity/Ajey> .
+
+<http://example.org/filmkg/entity/The_Wrap_that_EPiC> a kg:Film ;
+    rdfs:label "The Wrap that EPiC" ;
+    ns1:starring <http://example.org/filmkg/entity/Elvis> .
+
+<http://example.org/filmkg/entity/Ty_Burr> a kg:Person ;
+    rdfs:label "Ty Burr" ;
+    ns1:awardReceived <http://example.org/filmkg/entity/two> .
+
+<http://example.org/filmkg/entity/Van_Sant> a kg:Person ;
+    rdfs:label "Van Sant" ;
+    ns1:starring <http://example.org/filmkg/entity/Montgomery> .
+
+<http://example.org/filmkg/entity/Wolfs> a kg:Person ;
+    rdfs:label "Wolfs" ;
+    ns1:starring <http://example.org/filmkg/entity/George_Clooney> .
+
+<http://example.org/filmkg/entity/Yannick_Vollweiler> a kg:Person ;
+    rdfs:label "Yannick Vollweiler" ;
+    ns1:awardReceived <http://example.org/filmkg/entity/six> .
+
+<http://example.org/filmkg/entity/del_Toro> a kg:Organization ;
+    rdfs:label "del Toro" ;
+    ns1:starring <http://example.org/filmkg/entity/Doug_Jones> .
+
+ns1:awardReceived rdfs:label "awardReceived" .
+
+ns1:directedBy rdfs:label "directedBy" .
+
+ns1:narrativeLocation rdfs:label "narrativeLocation" .
+
+ns1:producedBy rdfs:label "producedBy" .
+
+ns1:productionCompany rdfs:label "productionCompany" .
+
+ns1:releaseDate rdfs:label "releaseDate" .
+
+ns1:starring rdfs:label "starring" .
+
+ns1:writtenBy rdfs:label "writtenBy" .
+
+<http://example.org/filmkg/entity/1> a kg:Entity ;
+    rdfs:label "1" .
+
+<http://example.org/filmkg/entity/2> a kg:Entity ;
+    rdfs:label "2" .
+
+<http://example.org/filmkg/entity/3_5> a kg:Entity ;
+    rdfs:label "3.5" .
+
+<http://example.org/filmkg/entity/5_863_392> a kg:Entity ;
+    rdfs:label "5,863,392" .
+
+<http://example.org/filmkg/entity/7_7_million> a kg:Entity ;
+    rdfs:label "$7.7 million" .
+
+<http://example.org/filmkg/entity/Ajey> a kg:Person ;
+    rdfs:label "Ajey" .
+
+<http://example.org/filmkg/entity/Anna> a kg:Person ;
+    rdfs:label "Anna" .
+
+<http://example.org/filmkg/entity/Arjun_S_O_Vyjayanthi> a kg:Organization ;
+    rdfs:label "Arjun S/O Vyjayanthi" .
+
+<http://example.org/filmkg/entity/Bhavani_Pathak> a kg:Organization ;
+    rdfs:label "Bhavani Pathak" .
+
+<http://example.org/filmkg/entity/Caitlin_Fang> a kg:Person ;
+    rdfs:label "Caitlin Fang" .
+
+<http://example.org/filmkg/entity/Creature> a kg:Organization ;
+    rdfs:label "Creature" .
+
+<http://example.org/filmkg/entity/Diya> a kg:Organization ;
+    rdfs:label "Diya" .
+
+<http://example.org/filmkg/entity/Doug_Jones> a kg:Person ;
+    rdfs:label "Doug Jones" .
+
+<http://example.org/filmkg/entity/Dreamboi> a kg:Person ;
+    rdfs:label "Dreamboi" .
+
+<http://example.org/filmkg/entity/Elvis> a kg:Person ;
+    rdfs:label "Elvis" .
+
+<http://example.org/filmkg/entity/F1> a kg:Place ;
+    rdfs:label "F1" .
+
+<http://example.org/filmkg/entity/Franklin_Richards> a kg:Person ;
+    rdfs:label "Franklin Richards" .
+
+<http://example.org/filmkg/entity/Gabriele_D_Annunzio> a kg:Person ;
+    rdfs:label "Gabriele D'Annunzio" .
+
+<http://example.org/filmkg/entity/George_Clooney> a kg:Person ;
+    rdfs:label "George Clooney" .
+
+<http://example.org/filmkg/entity/Hamnet> a kg:Organization ;
+    rdfs:label "Hamnet" .
+
+<http://example.org/filmkg/entity/Jarmusch> a kg:Person ;
+    rdfs:label "Jarmusch" .
+
+<http://example.org/filmkg/entity/Kathryn_Janeway> a kg:Person ;
+    rdfs:label "Kathryn Janeway" .
+
+<http://example.org/filmkg/entity/Kramer_Morgenthau> a kg:Person ;
+    rdfs:label "Kramer Morgenthau" .
+
+<http://example.org/filmkg/entity/Matthew_James_Wilkinson> a kg:Person ;
+    rdfs:label "Matthew James Wilkinson" .
+
+<http://example.org/filmkg/entity/Montgomery> a kg:Organization ;
+    rdfs:label "Montgomery" .
+
+<http://example.org/filmkg/entity/New_Faces> a kg:Organization ;
+    rdfs:label "New Faces" .
+
+<http://example.org/filmkg/entity/Olivia_Sui> a kg:Person ;
+    rdfs:label "Olivia Sui" .
+
+<http://example.org/filmkg/entity/Operation_Dhurandhar> a kg:Film ;
+    rdfs:label "Operation Dhurandhar" .
+
+<http://example.org/filmkg/entity/Pat_Daniels> a kg:Person ;
+    rdfs:label "Pat Daniels" .
+
+<http://example.org/filmkg/entity/Prabhas> a kg:Place ;
+    rdfs:label "Prabhas" .
+
+<http://example.org/filmkg/entity/Reed> a kg:Person ;
+    rdfs:label "Reed" .
+
+<http://example.org/filmkg/entity/Reed_Richards> a kg:Person ;
+    rdfs:label "Reed Richards" .
+
+<http://example.org/filmkg/entity/Rishab_Shetty> a kg:Person ;
+    rdfs:label "Rishab Shetty" .
+
+<http://example.org/filmkg/entity/Sambhaji> a kg:Person ;
+    rdfs:label "Sambhaji" .
+
+<http://example.org/filmkg/entity/Shu_Qi> a kg:Person ;
+    rdfs:label "Shu Qi" .
+
+<http://example.org/filmkg/entity/Tatiana> a kg:Place ;
+    rdfs:label "Tatiana" .
+
+<http://example.org/filmkg/entity/four> a kg:Entity ;
+    rdfs:label "four" .
+
+<http://example.org/filmkg/entity/rom_com> a kg:Organization ;
+    rdfs:label "rom‑com" .
+
+<http://example.org/filmkg/entity/six> a kg:Entity ;
+    rdfs:label "six" .
+
+<http://example.org/filmkg/entity/the_Industry_Choice_Award> a kg:Organization ;
+    rdfs:label "the Industry Choice Award" .
+
+<http://example.org/filmkg/entity/the_Param_Vir_Chakra> a kg:Organization ;
+    rdfs:label "the Param Vir Chakra" .
+
+<http://example.org/filmkg/entity/two> a kg:Entity ;
+    rdfs:label "two" .
+
+<http://example.org/filmkg/entity/3> a kg:Entity ;
+    rdfs:label "3" .
+
